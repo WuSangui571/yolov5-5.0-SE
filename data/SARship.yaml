@@ -1,0 +1,9 @@
+
+train: SSDDyolo-separate/images/train # 128 images
+val: SSDDyolo-separate/images/valid  # 128 images
+
+# number of classes
+nc: 1
+
+# class names
+names: [ 'ship' ]

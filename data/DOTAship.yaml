@@ -1,0 +1,9 @@
+
+train: DOTA/images/train # 128 images
+val: DOTA/images/val  # 128 images
+
+# number of classes
+nc: 1
+
+# class names
+names: [ 'ship' ]

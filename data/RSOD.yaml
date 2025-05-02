@@ -1,0 +1,9 @@
+
+train: RSODyolo/images/train # 128 images
+val: RSODyolo/images/test  # 128 images
+
+# number of classes
+nc: 4
+
+# class names
+names: [ 'plane','playground','oiltank','overpass' ]
